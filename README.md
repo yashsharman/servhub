@@ -22,27 +22,27 @@
 ## ✨ Key Features
 
 ### 🧩 Server & Group Management
-- 🗂️ **Custom Server Groups:** Organize services into groups (e.g., *Full Stack*, *Backend*, *Frontend*) and **Start**, **Stop**, or **Restart** an entire group in one click with configurable startup stagger delays.
-- ⚡ **One-Click Server Controls:** Start, stop, or restart individual servers (`Node.js`, `Python`, or custom commands) with a single click.
-- 📦 **JSON Import & Export:** Back up or share server and group configurations via JSON.
+- **Custom Server Groups:** Organize services into groups (e.g., *Full Stack*, *Backend*, *Frontend*) and **Start**, **Stop**, or **Restart** an entire group in one click with configurable startup stagger delays.
+- **One-Click Server Controls:** Start, stop, or restart individual servers (`Node.js`, `Python`, or custom commands) with a single click.
+- **JSON Import & Export:** Back up or share server and group configurations via JSON.
 
 ### 🛠️ Dependency & Environment Tools
-- 📥 **One-Click Dependency Installation:** Run `npm i` for Node.js services or automatically create a `venv` and install `requirements.txt` for Python services in one click (with optional auto-setup on first launch and clean reinstall support).
-- 🔐 **Built-in `.env` Manager:** Structured **Key-Value** table editor with inline editing, search filtering, secret value masking (`Hide/Show Values`), one-click variable addition/deletion, and a synchronized **Raw Text** mode.
+- **One-Click Dependency Installation:** Run `npm i` for Node.js services or automatically create a `venv` and install `requirements.txt` for Python services in one click (with optional auto-setup on first launch and clean reinstall support).
+- **Built-in `.env` Manager:** Structured **Key-Value** table editor with inline editing, search filtering, secret value masking (`Hide/Show Values`), one-click variable addition/deletion, and a synchronized **Raw Text** mode.
 
 ### 🛡️ Process Control, Port Safety & Telemetry
-- 🧹 **Clean Process-Tree Termination:** Terminates parent processes and all spawned child processes cleanly on Windows (`psutil` + `taskkill /F /T` fallback) so dev reloaders never leave orphaned background processes.
-- 🚦 **Port Conflict Detection:** Automatically detects if a configured port is already occupied while a server is stopped and provides a one-click **Free Port** button to terminate the blocking process.
-- 📊 **Live Resource Telemetry:** Displays real-time **CPU %**, **RAM (MB)**, and **uptime** for each running server, alongside compact status dot indicators.
+- **Clean Process-Tree Termination:** Terminates parent processes and all spawned child processes cleanly on Windows (`psutil` + `taskkill /F /T` fallback) so dev reloaders never leave orphaned background processes.
+- **Port Conflict Detection:** Automatically detects if a configured port is already occupied while a server is stopped and provides a one-click **Free Port** button to terminate the blocking process.
+- **Live Resource Telemetry:** Displays real-time **CPU %**, **RAM (MB)**, and **uptime** for each running server, alongside compact status dot indicators.
 
 ### 💻 Integrated Console & Developer Workflow
-- 📜 **Live Console Output:** Streams real-time `stdout`/`stderr` logs per server with color-coded severity levels, log search filtering, auto-scroll toggle, and one-click copy/clear.
-- 🚀 **Quick Actions:**
-  - 🤖 Launch **Claude Code** directly inside a service's working directory.
-  - 🌐 Open the service URL in your default browser.
-  - 📂 Open the project folder in **VS Code** or **File Explorer**.
-- 🎨 **Neo-Brutalist Themes:** Live 1-click theme switcher cycling between **Slate** (mid-tone default), **Dark**, and **Light** modes.
-- 📌 **Windows System Tray:** Minimize to tray to keep servers running in the background, with a safe **Stop All & Quit** confirmation on exit.
+- **Live Console Output:** Streams real-time `stdout`/`stderr` logs per server with color-coded severity levels, log search filtering, auto-scroll toggle, and one-click copy/clear.
+- **Quick Actions:**
+  - Launch **Claude Code** directly inside a service's working directory.
+  - Open the service URL in your default browser.
+  - Open the project folder in **VS Code** or **File Explorer**.
+- **Neo-Brutalist Themes:** Live 1-click theme switcher cycling between **Slate** (mid-tone default), **Dark**, and **Light** modes.
+- **Windows System Tray:** Minimize to tray to keep servers running in the background, with a safe **Stop All & Quit** confirmation on exit.
 
 ---
 
@@ -50,13 +50,13 @@
 
 | Shortcut | Action |
 | :--- | :--- |
-| `Ctrl + F` | 🔍 Focus server search |
-| `Esc` | ✖️ Clear active search/log filter |
-| `Ctrl + N` | ➕ Add a new server |
-| `Ctrl + R` | 🔄 Restart selected server |
-| `Ctrl + Enter` | ▶️ Start / Stop selected server |
-| `Ctrl + L` | 🧹 Clear current console logs |
-| `Up` / `Down` *(or `Alt + Up/Down`)* | ↕️ Navigate between servers |
+| `Ctrl + F` | Focus server search |
+| `Esc` | Clear active search/log filter |
+| `Ctrl + N` | Add a new server |
+| `Ctrl + R` | Restart selected server |
+| `Ctrl + Enter` | Start / Stop selected server |
+| `Ctrl + L` | Clear current console logs |
+| `Up` / `Down` *(or `Alt + Up/Down`)* | Navigate between servers |
 
 ---
 
@@ -64,10 +64,10 @@
 
 | Layer | Technology |
 | :--- | :--- |
-| 🐍 **Language** | Python 3.10+ |
-| 🖼️ **GUI Framework** | PySide6 (Qt 6 + QtSvg) |
-| 📈 **Process & System Monitoring** | `psutil` |
-| 📦 **Packaging (Optional)** | PyInstaller |
+| **Language** | Python 3.10+ |
+| **GUI Framework** | PySide6 (Qt 6 + QtSvg) |
+| **Process & System Monitoring** | `psutil` |
+| **Packaging (Optional)** | PyInstaller |
 
 ---
 
