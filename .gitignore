@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# PyInstaller / Build artifacts
+build/
+dist/
+
+# Local user configuration & shortcuts
+servers_config.json
+*.lnk
+
+# IDE / OS / Cache
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
